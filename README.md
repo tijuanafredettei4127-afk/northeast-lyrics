@@ -13,13 +13,10 @@
 
 ```
 [Chant]
-哐叽哐叽哐
-嘎啦嘎啦嘎
-哐叽哐叽哐
-嘎啦嘎啦嘎
-稀里哗啦嗦
-哐叽哐叽哐
-嘎啦嘎啦嘎
+哐叽哐叽呀哐叽
+哐叽哐叽呀哐叽
+哐叽哐叽呀哐叽
+哐叽哐叽嘿哐叽
 
 [副歌]
 嘎哈呀 嘎哈呀 咋就混成这个样
@@ -44,7 +41,7 @@
 
 ```
 用户主题
-  → 先写无意义 Chant（7 句，ABABCAB）
+  → 先写 7 音 ABABCAB 无意义 Chant（连唱 2~4 遍）
   → 再写主题句（大白话、能喊）
   → 定人设与时间线
   → 选辙（中东、言前、江阳、灰堆、由求、发花）
@@ -59,7 +56,7 @@
 | 文件 | 内容 |
 |---|---|
 | [`SKILL.md`](SKILL.md) | 技能入口：参数、步骤、输出格式、自检清单 |
-| [`references/chant.md`](references/chant.md) | ABABCAB 七句开场骨架、C 句写法、音节积木、24 条备选 |
+| [`references/chant.md`](references/chant.md) | 7 音 ABABCAB 骨架、C 的写法、24 组 A/B 组合、变奏与自测 |
 | [`references/style-guide.md`](references/style-guide.md) | 三首样本拆解、主题句公式、六辙押韵、12 种修辞、母题矩阵 |
 | [`references/lexicon.md`](references/lexicon.md) | 东北方言、生活意象、儿化、玄学词库、慎用词 |
 | [`references/examples.md`](references/examples.md) | 3 首原创示例 + “程序员 996”改写示范 |
@@ -112,7 +109,7 @@ git clone https://github.com/tijuanafredettei4127-afk/northeast-lyrics.git ~/.ds
 | 主题 | 必填 | 任意生活主题 |
 | 人设 | 40 岁上下东北爷们儿 | 青年、女性、老板、学生、宝妈 |
 | 情绪 | 自嘲 + 一点暖 | 爆笑、丧燃、豪迈、催泪 |
-| 开场 | 7 句 ABABCAB 无意义 Chant | A/B 材质可换（锣鼓/赶车/键盘声） |
+| 开场 | 每句 7 音 ABABCAB，连唱 2~4 遍 | A/B 材质可换（锣鼓/赶车/键盘声） |
 | 篇幅 | 主歌 + 副歌 ×2 + 尾声 | 短视频 8 句版 |
 | 韵辙 | 按主题自动选 | 中东 / 言前 / 江阳 / 灰堆 / 由求 / 发花 |
 
