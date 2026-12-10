@@ -70,12 +70,12 @@
 
 ```powershell
 # Windows PowerShell
-git clone https://github.com/<your-name>/northeast-lyrics.git "$env:USERPROFILE\.dsh\skills\northeast-lyrics"
+git clone https://github.com/tijuanafredettei4127-afk/northeast-lyrics.git "$env:USERPROFILE\.dsh\skills\northeast-lyrics"
 ```
 
 ```bash
 # macOS / Linux
-git clone https://github.com/<your-name>/northeast-lyrics.git ~/.dsh/skills/northeast-lyrics
+git clone https://github.com/tijuanafredettei4127-afk/northeast-lyrics.git ~/.dsh/skills/northeast-lyrics
 ```
 
 也可以放到共享的 `~/.agents/skills/`（DSH 同样会读取），或项目级 `<项目>/.dsh/skills/`、`<项目>/.agents/skills/`。
@@ -144,25 +144,6 @@ northeast-lyrics/
 ```bash
 node scripts/validate.mjs
 ```
-
-## 发布到 GitHub
-
-仓库已在本地初始化并完成首次提交。换成本人仓库地址后推送即可：
-
-```bash
-git remote add origin https://github.com/<your-name>/northeast-lyrics.git
-git push -u origin main
-```
-
-首次提交使用的是占位作者（`northeast-lyrics`）。想换成自己，先设置 Git 身份再改写作者：
-
-```bash
-git config --global user.name "你的名字"
-git config --global user.email "你的邮箱"
-git commit --amend --reset-author --no-edit
-```
-
-推之前建议在 GitHub 仓库里确认 License 显示为 MIT，并决定是否保留 `references/corpus.md`（见下方版权说明）。
 
 ## 版权与免责声明
 
