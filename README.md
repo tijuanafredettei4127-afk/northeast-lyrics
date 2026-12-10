@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Skill](https://img.shields.io/badge/Skill-SKILL.md-blue)](SKILL.md)
 
-一个给 AI 用的 **东北风格歌词生成 Skill**。把任意主题写成“东北热歌”：草根叙事、自嘲幽默、大白话金句、咒语式 Hook、一辙到底的押韵。
+一个给 AI 用的 **东北风格歌词生成 Skill**。把任意主题写成“东北热歌”：**无意义咒语开场** + 草根叙事、自嘲幽默、大白话金句、一辙到底的押韵。
 
 适用：原创东北风歌词、土味热歌、喊麦、二人转味小调、短视频 BGM 填词，或把“加班 / 还债 / 催婚 / 返乡”这类主题改写成东北味。
 
@@ -12,6 +12,10 @@
 > 主题：中年打工失败叙事
 
 ```
+[Chant]
+哐叽哐叽哐 哐叽哐叽哐
+哐叽哐叽 哐叽哐叽 哐——
+
 [副歌]
 嘎哈呀 嘎哈呀 咋就混成这个样
 一年到头瞎忙活 兜里还是溜溜光
@@ -35,11 +39,12 @@
 
 ```
 用户主题
+  → 先写无意义 Chant（拟音/咒语，2~4 句）
+  → 再写主题句（大白话、能喊）
   → 定人设与时间线
-  → 写 Hook（咒语型 / 口头禅型 / 排比型）
   → 选辙（中东、言前、江阳、灰堆、由求、发花）
   → 主歌（场景 → 细节 → 转折 → 自嘲金句）
-  → 副歌（Hook + 对比/排比 + 认命或顿悟）
+  → 副歌（主题句 + 对比/排比 + 认命或顿悟）
   → 桥段/尾声（回村、吃饭、知足）
   → 自检（能喊、押韵、有画面、不低俗）
 ```
@@ -49,7 +54,8 @@
 | 文件 | 内容 |
 |---|---|
 | [`SKILL.md`](SKILL.md) | 技能入口：参数、步骤、输出格式、自检清单 |
-| [`references/style-guide.md`](references/style-guide.md) | 三首样本拆解、Hook 公式、六辙押韵、12 种修辞、母题矩阵 |
+| [`references/chant.md`](references/chant.md) | 无意义开场的原理、音节积木、10 个模板、24 条现成 Chant |
+| [`references/style-guide.md`](references/style-guide.md) | 三首样本拆解、主题句公式、六辙押韵、12 种修辞、母题矩阵 |
 | [`references/lexicon.md`](references/lexicon.md) | 东北方言、生活意象、儿化、玄学词库、慎用词 |
 | [`references/examples.md`](references/examples.md) | 3 首原创示例 + “程序员 996”改写示范 |
 | [`references/corpus.md`](references/corpus.md) | 参考语料（版权归原作者，仅作风格研究） |
@@ -101,6 +107,7 @@ git clone https://github.com/<your-name>/northeast-lyrics.git ~/.dsh/skills/nort
 | 主题 | 必填 | 任意生活主题 |
 | 人设 | 40 岁上下东北爷们儿 | 青年、女性、老板、学生、宝妈 |
 | 情绪 | 自嘲 + 一点暖 | 爆笑、丧燃、豪迈、催泪 |
+| 开场 | 2~4 句无意义 Chant | 半咒语半主题、直接主题句 |
 | 篇幅 | 主歌 + 副歌 ×2 + 尾声 | 短视频 8 句版 |
 | 韵辙 | 按主题自动选 | 中东 / 言前 / 江阳 / 灰堆 / 由求 / 发花 |
 
@@ -114,6 +121,7 @@ northeast-lyrics/
 ├── README.md
 ├── LICENSE
 ├── references/
+│   ├── chant.md                 # 无意义开场构造法
 │   ├── style-guide.md           # 风格拆解与方法论
 │   ├── lexicon.md               # 方言与意象词库
 │   ├── examples.md              # 原创示例 + 改写示范
@@ -126,6 +134,7 @@ northeast-lyrics/
 ## 自定义
 
 - **换语料**：把你的歌词按 `corpus.md` 的格式放进去，再让 AI 对照 `style-guide.md` 的方法拆解，更新“样本对照”表。
+- **加 Chant**：在 `chant.md` 的音节表和“现成 Chant 备选”里补条目，注意别和原作咒语撞车。
 - **加母题**：在 `style-guide.md` 的母题矩阵里加一行（人设 / 冲突 / 意象 / 推荐辙 / 收尾方向）。
 - **加方言**：在 `lexicon.md` 对应分类补词，标注语气和风险。
 - **调尺度**：改 `SKILL.md` 的“输入参数”和“自检”两节，比如允许更狠的自嘲，或要求更短。

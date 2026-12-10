@@ -57,7 +57,7 @@ if (errors.length === 0) {
   notes.push(`引用的参考文件 = ${referenced.size} 个`)
 }
 
-for (const file of ['README.md', 'LICENSE', 'references/style-guide.md', 'references/lexicon.md', 'references/examples.md']) {
+for (const file of ['README.md', 'LICENSE', 'references/chant.md', 'references/style-guide.md', 'references/lexicon.md', 'references/examples.md']) {
   check(existsSync(join(root, file)), `缺少文件：${file}`)
 }
 
