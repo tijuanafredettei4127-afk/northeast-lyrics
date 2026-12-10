@@ -1,2 +1,5 @@
 * text=auto eol=lf
 *.ps1 text eol=crlf
+
+# 技能仓库以 Markdown 为主，隐藏语言统计，避免 GitHub 误标为 JavaScript
+scripts/*.mjs linguist-detectable=false
